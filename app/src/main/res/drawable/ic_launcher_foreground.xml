@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center a bold abstract M -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 28 80 L 28 35 L 54 55 L 80 35 L 80 80 L 68 80 L 68 52 L 54 65 L 40 52 L 40 80 Z" />
+    <path
+        android:fillColor="#FF7A00"
+        android:pathData="M 40 86 L 68 86 L 54 96 Z" />
+</vector>
